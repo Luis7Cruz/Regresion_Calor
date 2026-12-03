@@ -63,10 +63,12 @@ Ejecutado y documentado visualmente en `02_preprocesado/01_ETL_Preprocesamiento_
 
 ---
 
-### Fase 4 — Entrenamiento y Validación de Modelos (`04_entrenamiento/`) [SIGUIENTE ETAPA]
-* *Se iniciará únicamente después de aprobar el ETL y el dataset final:*
-  * Diagnóstico de no separabilidad lineal (todas las variables vs. objetivo, PCA 3D, t-SNE 2D).
-  * Baselines clásicos (`OLS`, `Huber`, `Random Forest`) vs. Red Profunda Multimodal (`CNN + MLP` con `MSE` y `Huber`).
+### Fase 4 — Entrenamiento, Diagnóstico y Optimización (`04_entrenamiento/`) [COMPLETADO]
+* [01_Diagnostico_No_Linealidad.ipynb](04_entrenamiento/01_Diagnostico_No_Linealidad.ipynb): 12 variables vs. objetivo, pruebas formales (`Jarque-Bera`, `Breusch-Pagan`, `Ramsey RESET`, `Cook's D`), PCA 3D y t-SNE 2D del espacio crudo.
+* [02_Entrenamiento_y_Comparativa_Modelos.ipynb](04_entrenamiento/02_Entrenamiento_y_Comparativa_Modelos.ipynb): partición por macrobloques `4×4` sin fuga espacial, baselines (`OLS`, `Huber`, `Random Forest`) vs. `CNN + MLP` (`MSE` vs. `Huber`), prueba de estrés con 5% outliers (`±25 °C`) y espacio latente aprendido.
+* [03_Analisis_Residuos_y_Optimizacion.ipynb](04_entrenamiento/03_Analisis_Residuos_y_Optimizacion.ipynb): análisis de residuos del modelo base, optimización guiada por errores (7 canales con `NDVI`/`NDBI`, 8 variables físicas/estacionales, ResCNN + doble pooling `Avg+Max`, búsqueda de `δ` óptimo en validación espacial) y validación post-optimización.
 
-### Fase 5 — Resultados, Métricas y Reporte Final (`05_resultados/`) [SIGUIENTE ETAPA]
-* Consolidación de tablas, figuras de alta resolución y documento final / LaTeX.
+### Fase 5 — Resultados, Métricas y Reporte Final (`05_resultados/`) [COMPLETADO]
+* **Ganador absoluto (`05_resultados/metricas_comparativa_final.csv`):** **`CNN + MLP Optimizada (Huber δ=1.2)`** → **`R² = 0.658`**, **`RMSE = 1.01 °C`**, **`MAE = 0.74 °C`**, **`MAE Outliers = 1.30 °C`** (todos los modelos clásicos obtienen `R² < 0`).
+* **Prueba de estrés (`05_resultados/prueba_estres_robustez.csv`):** ante `5%` de outliers extremos (`±25 °C`), `MSE` se degrada mientras `Huber` mantiene su desempeño intacto.
+* Figuras exportadas en `05_resultados/figuras_etl/`, `05_resultados/figuras_diagnostico/`, `05_resultados/figuras_modelos/` y `05_resultados/figuras_optimizacion/`, más pesos guardados en `05_resultados/modelo_cnn_mlp_huber.pt` y `05_resultados/modelo_cnn_mlp_optimizado.pt`.
