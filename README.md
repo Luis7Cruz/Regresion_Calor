@@ -44,7 +44,7 @@ Regresion_Calor/
 | 3. Random Forest | `-0.493` | `2.12` | `1.48` | `3.62` |
 | 4. CNN + MLP Básica (MSE) | `0.648` | `1.03` | `0.75` | `1.44` |
 | 5. CNN + MLP Básica (Huber) | `0.637` | `1.04` | `0.76` | `1.51` |
-| **6. CNN + MLP Optimizada (Huber δ=1.2)** | **`0.658`** | **`1.01`** | **`0.74`** | **`1.30`** |
+| **6. CNN + MLP Optimizada (Huber δ=1.2)** | **`0.647`** | **`1.03`** | **`0.75`** | **`1.32`** |
 
 ### Evidencia visual destacada
 
