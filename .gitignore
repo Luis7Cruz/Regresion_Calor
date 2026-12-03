@@ -1,0 +1,16 @@
+# Archivos satelitales y tensores pesados (>100 MB, regenerables con 01_descargas y 02_preprocesado)
+01_descargas/raw_scenes/*.npz
+03_datos_finales/uhi_mexico_imagenes.npy
+03_datos_finales/_tmp_imgs.dat
+
+# Cachés de Python y Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db

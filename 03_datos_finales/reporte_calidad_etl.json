@@ -1,0 +1,41 @@
+{
+  "candidatos_totales": 5760,
+  "muestras_finales": 5368,
+  "retencion_pct": 93.19,
+  "nulos_csv": 0,
+  "infinitos_csv": 0,
+  "duplicados": 0,
+  "nan_inf_imagenes": 0,
+  "imagenes_shape": [
+    5368,
+    5,
+    64,
+    64
+  ],
+  "imagenes_dtype": "float16",
+  "imagenes_rango": [
+    0.0,
+    1.0
+  ],
+  "muestras_por_ciudad": {
+    "CDMX": 1717,
+    "Monterrey": 1621,
+    "Puebla": 892,
+    "Mexicali": 573,
+    "Guadalajara": 565
+  },
+  "channel_mean": [
+    0.21199,
+    0.23244,
+    0.25216,
+    0.31563,
+    0.3228
+  ],
+  "channel_std": [
+    0.07039,
+    0.07389,
+    0.08119,
+    0.076,
+    0.07167
+  ]
+}
