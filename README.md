@@ -4,7 +4,7 @@ Proyecto completo de **Modelado Predictivo Multimodal (Visión Satelital + Datos
 
 ## Integrantes
 
-* **Luis Al Cruz Flores**
+* **Luis A Cruz Flores**
 * **Hania G García Soria**
 * **Diana L Cote Carrillo**
 * **Jesús Pérez Vázques**
